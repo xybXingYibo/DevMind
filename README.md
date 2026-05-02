@@ -107,7 +107,7 @@ mamba run -p .venv python demos/demo_code_review.py
 │   ├── demo_code_review.py   # Multi-agent code review pipeline
 │   ├── demo_refactor.py      # AI-driven refactoring pipeline
 │   └── demo_full_cycle.py    # Full development lifecycle
-├── screenshots/          # Demo screenshots
+├── output/          # Demo outputs
 ├── requirements.txt
 └── README.md
 ```

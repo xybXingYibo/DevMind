@@ -107,7 +107,7 @@ mamba run -p .venv python demos/demo_code_review.py
 │   ├── demo_code_review.py   # 多智能体代码审查流水线
 │   ├── demo_refactor.py      # AI 驱动重构流水线
 │   └── demo_full_cycle.py    # 完整开发生命周期
-├── screenshots/          # 演示截图
+├── outputs/          # 演示demo输出
 ├── requirements.txt
 └── README.md
 ```
